@@ -1,0 +1,17 @@
+# Agent Orchestrator Managed Workflow
+# This workflow is installed from: agent-orchestrator/workflows/quick-fix.yml
+name: quick-fix
+description: Quick bug fix workflow - plan, fix, test
+
+steps:
+  - id: plan
+    run: /agent-orc:plan "{input}"
+
+  - id: fix
+    run: /agent-orc:build "Fix based on {plan.files[0]}"
+
+  - id: test
+    run: /agent-orc:test
+
+  - id: pr
+    run: /agent-orc:pr

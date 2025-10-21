@@ -1,0 +1,20 @@
+# Agent Orchestrator Managed Workflow
+# This workflow is installed from: agent-orchestrator/workflows/develop-feature.yml
+name: develop-feature
+description: Plan, implement, test, and create PR for a feature
+
+steps:
+  - id: plan
+    run: /agent-orc:plan "{input}"
+
+  - id: build
+    run: /agent-orc:build "Review the plan from {plan.files[0]}"
+
+  - id: test
+    run: /agent-orc:test
+
+  - id: review
+    run: /agent-orc:review
+
+  - id: pr
+    run: /agent-orc:pr

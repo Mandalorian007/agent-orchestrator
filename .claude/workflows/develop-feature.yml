@@ -1,0 +1,18 @@
+name: develop-feature
+description: Custom workflow for agent-orchestrator project
+
+steps:
+  - id: plan
+    run: /agent-orc:plan "{input}"
+
+  - id: build
+    run: /agent-orc:build "Implement based on {plan.summary}"
+
+  - id: validate
+    run: /agent-orc:test "Run validation tests"
+
+  - id: docs
+    run: /agent-orc:review "Update documentation"
+
+  - id: pr
+    run: /agent-orc:pr "Create PR with detailed context"

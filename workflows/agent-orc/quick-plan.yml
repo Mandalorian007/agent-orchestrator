@@ -1,0 +1,7 @@
+# Agent Orchestrator Managed Workflow
+name: quick-plan
+description: Quick planning step only - useful for testing or creating standalone plans
+
+steps:
+  - id: plan
+    run: /agent-orc:plan "{input}"

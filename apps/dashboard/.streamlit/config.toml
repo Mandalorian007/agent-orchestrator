@@ -1,0 +1,39 @@
+# Agent Orchestrator - Spotify-Inspired Dark Theme
+# Based on Spotify's visual identity with blue accent for Agent Orchestrator brand
+
+[client]
+toolbarMode = "minimal"
+
+
+[theme]
+base = "dark"
+
+# Primary colors (blue instead of Spotify green to match Agent Orchestrator brand)
+primaryColor = "#3B82F6"               # Blue accent for interactive elements
+backgroundColor = "#2a2a2a"            # Dark gray (Spotify background)
+secondaryBackgroundColor = "#121212"   # Near black (Spotify secondary)
+
+# Text colors
+textColor = "#ffffff"                  # Pure white for maximum contrast
+linkColor = "#3B82F6"                  # Blue for links (matches primary)
+
+# UI Elements
+borderColor = "#7c7c7c"                # Medium gray borders
+borderRadius = "0.3rem"                # Minimal border radius for sharp edges
+enableBorders = true
+fullWidthButtonRadius = true           # Rounded buttons
+
+# Chart colors
+chartColors = ["#ffc862", "#2d46b9", "#b49bc8"]
+
+# Sidebar
+sidebarBackgroundColor = "#121212"     # Near black
+sidebarSecondaryBackgroundColor = "#000000"  # Pure black
+sidebarBorderColor = "#696969"         # Dark gray borders
+
+# Font
+font = "sans serif"
+
+[server]
+headless = true
+port = 7779

@@ -1,0 +1,61 @@
+/* Agent Orchestrator Dashboard - Custom Styles */
+
+/* Fix Streamlit nonsense branding and spacing */
+.block-container:nth-child(1) {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+  }
+
+/* Status badges */
+.status-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.status-completed {
+    background-color: #065F46;
+    color: #D1FAE5;
+}
+
+.status-pending {
+    background-color: #92400E;
+    color: #FEF3C7;
+}
+
+.status-processing {
+    background-color: #1E40AF;
+    color: #DBEAFE;
+}
+
+.status-failed {
+    background-color: #991B1B;
+    color: #FEE2E2;
+}
+
+/* Tool usage bars */
+.tool-bar {
+    display: flex;
+    align-items: center;
+    margin: 4px 0;
+    font-size: 0.85rem;
+}
+
+.tool-name {
+    min-width: 70px;
+    font-weight: 600;
+}
+
+.tool-visual {
+    flex: 1;
+    margin: 0 8px;
+    color: var(--primary-color);
+}
+
+.tool-count {
+    min-width: 80px;
+    text-align: right;
+    opacity: 0.8;
+}
